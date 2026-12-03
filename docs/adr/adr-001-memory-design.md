@@ -1,6 +1,6 @@
 # ADR-001 · Memória de decisão como cadeia de hash + índice vetorial, não histórico de conversa simples
 
-**Status:** accepted
+**Status:** aceito. A infraestrutura do hackathon (CockroachDB Cloud e Bedrock) foi substituída no ADR-002; o desenho segue valendo.
 **Data:** 2026-07-10
 **Owner:** Raphael Oliveira Bomfim
 **Frente:** Outro (Hackathons — CockroachDB × AWS, projeto ProofMemory)
